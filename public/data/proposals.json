@@ -208,5 +208,15 @@
     "status": "Under Review",
     "date": "2025-08-20",
     "votes": 0
+  },
+  {
+    "id": 22,
+    "pillar": "CET",
+    "type": "Suggestion",
+    "text": "Why pay anthropic and openai APIs at $20 per million tokens? get them up to 90% off!\n\nPerfect for agentic workloads or coding.\n\nhttps://massivetokens.com/signup?ref=SN3VNZN295",
+    "contributor": "support massivetokens (support@massivetokens.com)",
+    "status": "Under Review",
+    "date": "2026-12-30",
+    "votes": 0
   }
 ]
